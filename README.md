@@ -84,3 +84,7 @@ python -m unittest discover tests -v
 | `frontend/index.html` | Web page |
 | `tests/test_api.py` | Automated tests |
 | `model_backup/` | The model files from before the training fixes |
+
+## Author
+
+Made by [patan-nafisa](https://github.com/patan-nafisa).
